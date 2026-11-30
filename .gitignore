@@ -7,4 +7,6 @@ venv/
 
 # Datasets
 CV/*/src/dataset/
+CV/*/src/data/
 DNN/*/src/dataset/
+test_/
