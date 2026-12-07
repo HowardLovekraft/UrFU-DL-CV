@@ -13,15 +13,15 @@ def fixdir(func: Callable[[], Path]):
 
 
 def get_project_root() -> Path:
-    """Возвращает абсолютный путь к проекту."""
-    return Path.cwd().resolve()
+    """Возвращает путь к проекту."""
+    return Path.cwd()
 
 
 def get_dataset_path() -> Path:
     """Возвращает путь к датасету."""
     path = get_project_root() / "dataset"
     if not path.exists():
-        raise FileNotFoundError("Датасет должен быть в сурсах!")
+        raise FileNotFoundError("Place dataset into the 'src' folder!")
     return path
     
 def get_dataset_data_path() -> Path:
