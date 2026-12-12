@@ -1,0 +1,21 @@
+artifact_path: mlflow-artifacts:/1/models/m-655e69ecb9184741a3abe9d12558742f/artifacts
+flavors:
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.15.0+cpu
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-655e69ecb9184741a3abe9d12558742f
+model_size_bytes: 38985413
+model_uuid: m-655e69ecb9184741a3abe9d12558742f
+prompts: null
+run_id: 006d8bcacb254c548f32361782e6c724
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1, 3,
+    128, 128]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1,
+    1, 128, 128]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-12 20:00:37.912097'

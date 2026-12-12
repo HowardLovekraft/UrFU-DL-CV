@@ -21,7 +21,8 @@ def get_dataset_path() -> Path:
     """Возвращает путь к датасету."""
     path = get_project_root() / "dataset"
     if not path.exists():
-        raise FileNotFoundError("Place dataset into the 'src' folder!")
+        msg = "Dataset was not found! Place dataset into the 'src' folder."
+        raise FileNotFoundError(msg)
     return path
     
 def get_dataset_data_path() -> Path:
@@ -49,9 +50,9 @@ def get_val_masks_path() -> Path:
     """Возвращаеть путь к маскам валидационной выборки."""
     return get_dataset_data_path() / 'train_val.csv'
 
-def get_submit_data_path() -> Path:
+def get_test_data_path() -> Path:
     """Возвращаеть путь к тестовым данным."""
-    return get_dataset_path() / 'test_new'
+    return (get_dataset_path() / 'test_64') / 'images'
 
 
 @fixdir
