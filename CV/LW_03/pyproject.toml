@@ -3,9 +3,6 @@ name = "lw-03"
 version = "0.1.0"
 description = "Лабораторная работа №3 по предмету 'Computer Vision'"
 readme = "README.md"
-authors = [
-    { name = "HowardLovekraft", email = "117375241+HowardLovekraft@users.noreply.github.com" }
-]
 requires-python = ">=3.14"
 dependencies = [
     "pandas>=3.1.1",
